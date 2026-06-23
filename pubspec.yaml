@@ -1,0 +1,5 @@
+name: animal_shelter
+description: Консольное приложение для управления приютом домашних животных.
+version: 1.0.0
+environment:
+  sdk: '>=3.0.0 <4.0.0'
